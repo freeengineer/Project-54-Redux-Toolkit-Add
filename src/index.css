@@ -1,0 +1,117 @@
+body {
+  background: url("https://i.pinimg.com/originals/a1/e3/5b/a1e35bae56ed2fe808acef36cca946d8.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 130px;
+  text-align: center;
+  background-color: black;
+  font-weight: 800;
+  color: white;
+  padding: 20px;
+  border: none;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  font-size: 2.5rem;
+  text-decoration: underline;
+}
+
+.subtitle {
+  display: flex;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.car-form {
+  margin: 20px 400px;
+  font-size: 1.25rem;
+  padding: 15px;
+  border: 2px solid rgb(0, 0, 0);
+  background-color: rgb(255, 255, 255, 0.4);
+}
+
+.car-form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.field {
+  display: flex;
+  margin-left: 20px;
+}
+
+.field label {
+  font-size: 1.75rem;
+  margin-left: 5px;
+  margin-right: 20px;
+}
+
+.field input {
+  background-color: #f1ecec;
+  margin-left: 1rem;
+  padding: 6px 10px;
+  font-size: 1rem;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.car-form-panel button {
+  padding: 5px 8px;
+  font-size: 1.25rem;
+  cursor: pointer;
+  background-color: #3273dc;
+  color: white;
+  border-radius: 5px;
+  align-self: flex-end;
+}
+
+.car-form-panel button:hover {
+  background-color: #193c71;
+}
+
+.car-list {
+  border: 1px solid;
+  margin: 30px 400px;
+}
+
+.panel {
+  color: black;
+  background-color: rgb(255, 255, 255, 0.4);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.car-list p {
+  font-size: 1.5rem;
+}
+
+.car-list .no-cars {
+  font-style: italic;
+  display: block;
+  margin: 20px;
+}
+.one {
+  display: flex;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+.button {
+  background-color: #3273dc;
+  font-size: 1.25rem;
+  padding: 5px 25px;
+  margin-right: 2rem;
+}
